@@ -15,12 +15,12 @@ class LinearRegression:
         self.bias = 0
 
         for _ in range(self.n_iters):
-            y_pred = np.dot(X, self.weights) + self.bias
+            y_pred = np.dot(X, self.weights) + self.bias # y= mx + b
 
-            dw = (1/n_samples) * np.dot(X.T, (y_pred-y))
+            dw = (1/n_samples) * np.dot(X.T, (y_pred-y)) 
             db = (1/n_samples) * np.sum(y_pred-y)
 
-            self.weights = self.weights - self.lr * dw
+            self.weights = self.weights - self.lr * dw  # learning rate = lr and gradient decesent
             self.bias = self.bias - self.lr * db
 
     def predict(self, X):
