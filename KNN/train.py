@@ -10,6 +10,7 @@ cmap = ListedColormap(['#FF0000','#00FF00','#0000FF'])
 iris = datasets.load_iris()
 X, y = iris.data, iris.target
 
+#split
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=1234)
 
 plt.figure()
